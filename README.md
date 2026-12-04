@@ -4,8 +4,10 @@
 ![GitHub Downloads (specific asset, all releases)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/module.zip)
 ![GitHub Release Date](https://img.shields.io/github/release-date/gsimon2/dramatic-rolls)
 
+![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/3.3.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/3.2.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/3.1.2/module.zip)
+<!--
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/3.1.1/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/3.1.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/3.0.2/module.zip)
@@ -29,6 +31,7 @@
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/1.0.2/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/1.0.1/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/dramatic-rolls/v1.0.0/module.zip)
+-->
 
 ---
 
@@ -40,6 +43,7 @@
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.9.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.8.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.7.5/module.zip)
+<!--
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.7.4/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.7.3/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.7.2/module.zip)
@@ -60,6 +64,7 @@
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.1.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/1.0.3/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/hide-player-ui/v1.0.2/module.zip)
+-->
 
 ---
 
@@ -69,12 +74,14 @@
 
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.1.4/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.1.3/module.zip)
+<!--
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.1.2/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.1.1/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.1.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.0.2/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.0.1/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/close-player-art/1.0.0/module.zip)
+-->
 
 ---
 
@@ -85,9 +92,11 @@
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/pf2e-inspire-courage/1.1.3/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/pf2e-inspire-courage/1.1.2/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/pf2e-inspire-courage/1.1.1/module.zip)
+<!--
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/pf2e-inspire-courage/1.1.0/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/pf2e-inspire-courage/1.0.1/module.zip)
 ![GitHub release (latest by date and asset)](https://img.shields.io/github/downloads/gsimon2/pf2e-inspire-courage/1.0.0/module.zip)
+-->
 
 ---
 
